@@ -1,6 +1,6 @@
 # GetItAllConnected
 
-🔒 Laatste security check: 2026-12-12 21:01 CET
+🔒 Laatste security check: 2026-12-13 21:01 CET
 
 Vroege iOS/SwiftUI-scaffold (gestart 17 januari 2021). Bevat nog alleen het
 standaard Xcode-startscherm — geen ontwikkelde functionaliteit.
